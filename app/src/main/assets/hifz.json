@@ -1,0 +1,26 @@
+[
+  {
+    "surah": 112, "ayah": 1, "surahName": "الإخلاص",
+    "text": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+    "tafsir": "قل يا محمد: الله هو الواحد الأحد الذي لا شريك له ولا نظير.",
+    "reason": null, "verified": false
+  },
+  {
+    "surah": 112, "ayah": 2, "surahName": "الإخلاص",
+    "text": "اللَّهُ الصَّمَدُ",
+    "tafsir": "الصمد: السيد الكامل في صفاته الذي تقصده الخلائق في حوائجها.",
+    "reason": null, "verified": false
+  },
+  {
+    "surah": 112, "ayah": 3, "surahName": "الإخلاص",
+    "text": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+    "tafsir": "لا والد له ولا ولد، تنزّه عن النقائص والحاجة.",
+    "reason": null, "verified": false
+  },
+  {
+    "surah": 112, "ayah": 4, "surahName": "الإخلاص",
+    "text": "وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+    "tafsir": "ولا مثيل له ولا نظير ولا شبيه.",
+    "reason": null, "verified": false
+  }
+]
