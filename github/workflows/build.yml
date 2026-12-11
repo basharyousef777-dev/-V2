@@ -1,0 +1,18 @@
+# 1) مفتاح التوقيع (مرة واحدة فقط، احتفظ به ولا ترفعه)
+keytool -genkeypair -v -keystore release.jks -alias adhkari -keyalg RSA -keysize 2048 -validity 36500
+
+# 2) رفع المشروع على GitHub (غيّر USER باسم حسابك)
+cd adhkari
+git init
+git add .
+git commit -m "الإصدار الأول"
+git branch -M main
+git remote add origin https://github.com/USER/adhkari.git
+git push -u origin main
+
+# 3) حوّل المفتاح لنص وانسخه للسر KEYSTORE_BASE64
+base64 -w0 release.jks        # على ماك: base64 -i release.jks
+
+# 4) أمر البناء
+git tag v0.1.0
+git push origin v0.1.0
